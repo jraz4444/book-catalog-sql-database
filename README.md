@@ -1,6 +1,6 @@
 # Book Cataloging & Review Relational Database
 
-A normalized (3NF) relational database designed and implemented to manage a book cataloging and reader review platform. Originally built as a team project for **MSIT 630** using **Oracle APEX** and **MySQL**, with database modeling completed in **Lucidchart**.
+A normalized (3NF) relational database designed and implemented to manage a book cataloging and reader review platform. Using **Oracle APEX** and **MySQL**, with database modeling completed in **Lucidchart**.
 
 ## Key Skills Demonstrated
 - **Database Design & Modeling:** Entity-Relationship (E-R) diagramming, 1NF/2NF/3NF normalization, recursive and many-to-many relationship resolution via associative tables.
@@ -60,5 +60,3 @@ All DDL, DML (sample data), and analytical queries are combined in [`database.sq
 
 ---
 
-## Contributors
-Team E — Cameron Jones, Erik Krohnstad, Spencer Lichstrahl, Jonathan Raz
